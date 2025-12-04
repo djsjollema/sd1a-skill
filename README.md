@@ -18,3 +18,5 @@ git add .
 git commit -m "Eerste commit"
 git push -u origin main
 ```
+
+<img src="trump2.gif">
